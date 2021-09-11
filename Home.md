@@ -1,6 +1,6 @@
 # What is NCS?
 
-NCS is a combat system built in the Second Life Framework. Though it's a system that is not mainly focused on roleplay, it has been inspired by roleplay videogames around the world. Before you ask, we are not like any other Combat System in Second Life.
+NCS is a combat system built in the [Second Life](https://secondlife.com) Framework. Though it's a system that is not mainly focused on roleplay, it has been inspired by roleplay videogames around the world. Before you ask, we are not like any other Combat System in Second Life.
 
 # What makes us different?
 
