@@ -47,7 +47,7 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 # Gargoyle
 
-<img width=400 height=400 src="https://i.pinimg.com/564x/55/e7/36/55e7368c8a4d41d629b0173cff9b15ad.jpg"/>
+<img width=350 height=500 src="https://i.pinimg.com/564x/47/39/e0/4739e068f93098334c4a5fd68bee25e8.jpg"/>
 
 **Racial recovery**: Uses `Hook` skill for gaining racial points.
 
