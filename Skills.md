@@ -1,97 +1,74 @@
+# Skills
+
+Each `race` has a single special skill and strength that makes each of them unique. Even when they have their unique abilities, we work hard on doing a balanced system. That's why any `Class` and any `Race` would be as strong as any. To seeing each race's special abilities go to [**Races & Classes**](https://github.com/ncs-sl/support/wiki/Races-&-classes).
+
 ## Offensive
 
 ### DPS
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **Dart:** Charges upon a selected enemy causing damage and stunning it.
+
+* **Wreck:** Causes damage over time to an enemy target.
+* **Choke:** Steals stamina from an enemy target and weakens it.
+* **Strike:** Damages an enemy target''s health and weakens it.
+
 ### Healer
 
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **BombShell:** Stuns enemies in the area
+* **Ignite:** Poisons an enemy target causing damage over time
 
 ### Tank
 
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **BombShell:** Stuns enemies in the area
+* **Haze:** Stuns a target enemy and causes health damage
+* **KnockDown:** Pulls all enemies around and causes health damage
 
 ### Caster
 
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **VooDoo:** Causes damage over time to an enemy target
+* **Jinx:** Causes damage to an enemy target''s health and stamina in exchange of your racial points. The enemy gets cursed as well
+* **GritDraw:** Causes damage to an enemy target''s stamina and weakens it.
 
 # Healing
 
 ### DPS
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **Revitalize:** Recovers health and removes weak effects
 
 ### Healer
 
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **HealSelf:** Recovers health and gains an active health regeneration for a small amount of time
+* **Heal:** Heals an ally target's health and removes stunning effects
+* **Recover:** Heals an ally target's stamina and removes weak effects
+* **Revive:** Revive's an ally target
+* **PoisonCut:** Heals an ally target's health and removes poisoning effects
 
 ### Tank
 
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **Revitalize:** Recovers health and removes weak effects
 
 ### Caster
 
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **Revitalize:** Provides stamina to an ally target
+* **GritAlly:** Recovers health and removes stunning effects
 
 # Support
 
 ### DPS
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **Ferocity:** Temporarily increase damage dealt by melee attacks
+* **Endure:** Temporarily increase maximum health
 
 ### Healer
 
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **Empower:** Temporarily increase melee damage to an ally target
+* **Flank:** Temporarily increase armor to an ally target
+* **Endurance:** Temporarily increase max stamina in exchange of racial points
+* **TeamHeal:** Heals ally's in the erea with a regeneration effect.
 
 ### Tank
 
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **Ferocity:** Temporarily increase damage dealt by melee attacks
+* **Endure:** Temporarily increase maximum health
+* **Adamant:** Temporarily increase armor in exchange of racial points
 
 ### Caster
 
-* Skill 1
-* Skill 2
-* Skill 3
-* Skill 4
-* Skill 5
+* **SelfScreen:** Temporarily increase it''s armor and heals a small amount of stamina in exchange of racial points
