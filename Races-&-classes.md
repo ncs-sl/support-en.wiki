@@ -6,6 +6,8 @@
 
 **Special skill**: `Evolution`
 
+**Strength**: `Overall strength with high Self-Healing`
+
 **Description**: Alien is a race that would feel comfortably on any class. It's `racial recovery` skill provides
 the Alien with a notable self-healing effect. Also it's `special skill` allows this race to temporary increase
 it's stat points. Which makes the `Alien` stronger on any aspect of the character's `stat build`
@@ -23,6 +25,8 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 **Special skill**: `BioRegen`
 
+**Strength**: `Drains enemy's racial points. High stamina recovery`
+
 **Description**: Android is a dangerous enemy since it can steal racial points from it's enemies. It's `special skill` is a strong stamina regen. Which makes the race particularly useful for people who's gameplay uses big amounts of stamina in small periods of time.
 
 * **DPS**: Enforcer
@@ -34,11 +38,13 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 <img width=300 height=500 src="https://i.pinimg.com/564x/26/f6/05/26f605946331fc02a7d5607273535c22.jpg"/>
 
-**Racial recovery**: Uses `Hook` skill for gaining racial points.
+**Racial recovery**: Uses `Confuse` skill for gaining racial points.
 
-**Special skill**: `BioRegen`
+**Special skill**: `Silence`
 
-**Description**: Android is a dangerous enemy since it can steal racial points from it's enemies. It's `special skill` is a strong stamina regen. Which makes the race particularly useful for people who's gameplay uses big amounts of stamina in small periods of time.
+**Strength**: `Can prevent enemies to use any skill temporarily. High self-heal recovery`
+
+**Description**: Fae is a dangerous enemy because of it's strong healing capabilities and the way it can temporarily disable enemies
 
 * **DPS**: GreatLord
 * **Healer**: Leprechaun
@@ -49,11 +55,13 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 <img width=350 height=500 src="https://i.pinimg.com/564x/47/39/e0/4739e068f93098334c4a5fd68bee25e8.jpg"/>
 
-**Racial recovery**: Uses `Hook` skill for gaining racial points.
+**Racial recovery**: Uses `Gravel` skill for gaining racial points.
 
-**Special skill**: `BioRegen`
+**Special skill**: `Rock`
 
-**Description**: Android is a dangerous enemy since it can steal racial points from it's enemies. It's `special skill` is a strong stamina regen. Which makes the race particularly useful for people who's gameplay uses big amounts of stamina in small periods of time.
+**Strength**: `High self-healing capabilities. High resistance`
+
+**Description**: -
 
 * **DPS**: Scoria
 * **Healer**: Magma
