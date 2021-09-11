@@ -1,3 +1,5 @@
+# Alien
+
 <img width=400 height=400 src="https://i.pinimg.com/564x/b5/ba/a3/b5baa3c085cd515dd77f94692b095834.jpg"/>
 
 **Racial recovery**: Uses `Abduction` skill for gaining racial points.
@@ -13,7 +15,7 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 * **Tank**: Ravager
 * **Caster**: Telepath
 
-# Alien
+# Android
 
 <img width=350 height=500 src="https://i.pinimg.com/564x/91/20/ee/9120ee108876ab1cf2b764474b31cc3b.jpg"/>
 
@@ -28,7 +30,7 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 * **Tank**: Sentry
 * **Caster**: Targeter
 
-# Android
+# Fae
 
 <img width=300 height=500 src="https://i.pinimg.com/564x/26/f6/05/26f605946331fc02a7d5607273535c22.jpg"/>
 
@@ -43,7 +45,7 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 * **Tank**: Orc
 * **Caster**: Seer
 
-# Fae
+# Gargoyle
 
 <img width=400 height=400 src="https://i.pinimg.com/564x/55/e7/36/55e7368c8a4d41d629b0173cff9b15ad.jpg"/>
 
@@ -57,5 +59,3 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 * **Healer**: Magma
 * **Tank**: Rock
 * **Caster**: Golem
-
-# Gargoyle
