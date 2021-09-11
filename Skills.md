@@ -28,7 +28,7 @@ Each `race` has a single special skill and strength that makes each of them uniq
 * **Jinx:** Causes damage to an enemy target''s health and stamina in exchange of your racial points. The enemy gets cursed as well
 * **GritDraw:** Causes damage to an enemy target''s stamina and weakens it.
 
-# Healing
+## Healing
 
 ### DPS
 * **Revitalize:** Recovers health and removes weak effects
@@ -50,7 +50,7 @@ Each `race` has a single special skill and strength that makes each of them uniq
 * **Revitalize:** Provides stamina to an ally target
 * **GritAlly:** Recovers health and removes stunning effects
 
-# Support
+## Support
 
 ### DPS
 * **Ferocity:** Temporarily increase damage dealt by melee attacks
