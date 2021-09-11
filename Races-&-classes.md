@@ -35,13 +35,31 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 ***
 
+<img width=300 height=500 src="https://i.pinimg.com/564x/26/f6/05/26f605946331fc02a7d5607273535c22.jpg"/>
+
 # Fae
+
+**Racial recovery**: Uses `Hook` skill for gaining racial points.
+
+**Special skill**: `BioRegen`
+
+**Description**: Android is a dangerous enemy since it can steal racial points from it's enemies. It's `special skill` is a strong stamina regen. Which makes the race particularly useful for people who's gameplay uses big amounts of stamina in small periods of time.
+
 * **DPS**: GreatLord
 * **Healer**: Leprechaun
 * **Tank**: Orc
 * **Caster**: Seer
 
 # Gargoyle
+
+<img width=400 height=400 src="https://i.pinimg.com/564x/55/e7/36/55e7368c8a4d41d629b0173cff9b15ad.jpg"/>
+
+**Racial recovery**: Uses `Hook` skill for gaining racial points.
+
+**Special skill**: `BioRegen`
+
+**Description**: Android is a dangerous enemy since it can steal racial points from it's enemies. It's `special skill` is a strong stamina regen. Which makes the race particularly useful for people who's gameplay uses big amounts of stamina in small periods of time.
+
 * **DPS**: Scoria
 * **Healer**: Magma
 * **Tank**: Rock
