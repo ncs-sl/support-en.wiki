@@ -22,7 +22,7 @@ Each user will gain XP over time. When the user levels up, he will get 10 stat p
   * Scales stronger on [DPS](https://github.com/ncs-sl/support-en/wiki/Races-&-classes)
 * **Perception:**
   * Determines the amount of melee hits per second.
-  * Determines the chance to hit melee attacks.
+  * Determines the chance to land melee attacks.
 * **Finesse:**
   * Determines the chances of avoiding melee attacks.
 
