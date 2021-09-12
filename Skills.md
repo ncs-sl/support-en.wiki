@@ -28,7 +28,7 @@ Will affect the nearest enemy in front of the caster.
 * **Dart:** Charges upon a selected enemy causing damage and stunning it.
 * **Wreck:** Causes damage over time to an enemy target.
 * **Choke:** Steals stamina from an enemy target and weakens it.
-* **Strike:** Damages an enemy target''s health and weakens it.
+* **Strike:** Damages an enemy target's health and weakens it.
 
 ### Healer
 
@@ -44,8 +44,8 @@ Will affect the nearest enemy in front of the caster.
 ### Caster
 
 * **VooDoo:** Causes damage over time to an enemy target
-* **Jinx:** Causes damage to an enemy target''s health and stamina in exchange of your racial points. The enemy gets cursed as well
-* **GritDraw:** Causes damage to an enemy target''s stamina and weakens it.
+* **Jinx:** Causes damage to an enemy target's health and stamina in exchange of your racial points. The enemy gets cursed as well
+* **GritDraw:** Causes damage to an enemy target's stamina and weakens it.
 
 ## Healing
 
@@ -90,4 +90,4 @@ Will affect the nearest enemy in front of the caster.
 
 ### Caster
 
-* **SelfScreen:** Temporarily increase it''s armor and heals a small amount of stamina in exchange of racial points
+* **SelfScreen:** Temporarily increase it's armor and heals a small amount of stamina in exchange of racial points
