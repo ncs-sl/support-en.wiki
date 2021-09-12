@@ -13,9 +13,9 @@ That's why we provide a repository for reporting issues or asking for new featur
 
 Developers: [EzeBongiovi](https://github.com/ezebongiovi), Aguila Kubrick
 
-# Where can we find the system active?
+# Where can I find the system active?
 
-You can visit us on our lab and test field. 
+You can visit us on our lab and test field. [**LANDMARK LINK**](http://maps.secondlife.com/secondlife/Tawa/68/18/82)
 
 # How does the system work?
 
