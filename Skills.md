@@ -4,15 +4,23 @@ Each **race** has a single special skill and strength that makes each of them un
 
 ## Type of targets:
 
-* **Area skill:** Area skills affect the caster and people around. Offensive area skills will only affect to people wearing a **different** group tag than the caster. Healing or Support area skills will only affect users wearing the **same** group tag than the caster.
-* **Target skill:** Will affect the targeted user whether the skill is offensive, healing or support.
-* **Self skill:** Will affect only the caster
+### Area skill:
+
+Area skills affect the caster and people around. Offensive area skills will only affect to people wearing a **different** group tag than the caster. Healing or Support area skills will only affect users wearing the **same** group tag than the caster.
+
+### Target skill:
+
+Will affect the targeted user whether the skill is offensive, healing or support.
+
+### Self skill:
+
+Will affect only the caster
 
 ## Offensive
 
 ### DPS
-* **Dart:** Charges upon a selected enemy causing damage and stunning it.
 
+* **Dart:** Charges upon a selected enemy causing damage and stunning it.
 * **Wreck:** Causes damage over time to an enemy target.
 * **Choke:** Steals stamina from an enemy target and weakens it.
 * **Strike:** Damages an enemy target''s health and weakens it.
