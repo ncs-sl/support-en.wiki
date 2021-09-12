@@ -5,7 +5,7 @@ Each user will gain XP over time. When the user levels up, he will get 10 stat p
 
 * **Fortitude:** 
   * Determines the user's maximum health 
-  * Determines the user's the maximum racial points.
+  * Determines the user's maximum racial points.
 * **Endurance:** 
   * Determines the user's maximum stamina
 * **Will:** 
