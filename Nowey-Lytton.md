@@ -2,7 +2,7 @@
 
 # Special Credits to Nowey Lytton
 
-NCS started as a personal project a few years ago by **Aguila Kubrick**. He built the whole client-side of the system imitating an existing combat system in Second Life. During this process of development a dream started to appear, the dream of a system that would be far superior to any other existing system. He knew he couldn't do it all on his own so he invited `Nowey Lytton` to help. 
+NCS started as a personal project a few years ago by **Aguila Kubrick**. He built the whole client-side of the system based on an existing combat system in Second Life. During this process of development a dream started to appear, the dream of a system that would be far superior to any other existing system. He knew he couldn't do it all on his own so he invited `Nowey Lytton` to help. 
 
 As soon as Aguila asked for help `Nowey` jumped in! Thinking and documenting all of the races for the system Aguila was building. After some time, Aguila Kubrick gave up on the project. He realized it was much more work than everyone expected. A few years later EzeBongiovi and Aguila Kubrick meet each other. A natural talk between nerds started where they shared dead projects... As soon as EzeBongiovi heard about building the best combat system ever! He jumped in as well! So they started working together on the novelty combat system that later would be oficially called **NCS**.
 
