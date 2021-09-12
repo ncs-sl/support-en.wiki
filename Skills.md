@@ -81,7 +81,7 @@ Will affect the nearest enemy in front of the caster.
 
 ### Healer
 
-* **Empower:** Temporarily increase melee damage to an ally target
+* **Empower:** Temporarily increases the target's melee damage and it's perception stat.
 * **Flank:** Temporarily increase armor to an ally target
 * **Endurance:** Temporarily increase max stamina in exchange of racial points
 * **TeamHeal:** Heals ally's in the erea with a regeneration effect.
