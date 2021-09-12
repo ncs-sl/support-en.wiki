@@ -15,4 +15,4 @@ Developers: [EzeBongiovi](https://github.com/ezebongiovi), Aguila Kubrick
 
 # How does the system work?
 
-Visit our Wiki for information about the skills, races, classes and more!
+Go try it yourself!
