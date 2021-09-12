@@ -2,7 +2,7 @@
 
 Each **race** has a single special skill and strength that makes each of them unique. Even when they have their unique abilities, we work hard on doing a balanced system. That's why any **class** and any **race** would be as strong as any. To seeing each race's special abilities go to [**Races & Classes**](https://github.com/ncs-sl/support/wiki/Races-&-classes).
 
-Type of skills:
+## Type of targets:
 
 * **Area skill:** Area skills affect the caster and people around. Offensive area skills will only affect to people wearing a **different** group tag than the caster. Healing or Support area skills will only affect users wearing the **same** group tag than the caster.
 * **Target skill:** Will affect the targeted user whether the skill is offensive, healing or support.
