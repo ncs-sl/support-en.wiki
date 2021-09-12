@@ -2,10 +2,10 @@
 
 # Special Credits to Nowey Lytton
 
-NCS started as a personal project a few years ago by Aguila Kubrick. He built the whole client-side of the system copying an existing combat system in Second Life. During this process of development started a dream, the dream of a system that would be far superior to any other existing system. So Aguila Kubrick invited `Nowey Lytton` to help. 
+NCS started as a personal project a few years ago by **Aguila Kubrick**. He built the whole client-side of the system copying an existing combat system in Second Life. During this process of development a dream started to appear, the dream of a system that would be far superior to any other existing system. He knew he couldn't do it all on his own so he invited `Nowey Lytton` to help. 
 
-As soon as Aguila asked for help, `Nowey` spent her own time on thinking and documenting all the races for this novelty combat system Aguila was building. After some time, Aguila Kubrick gave up on the development of the system, since it was much more work than everyone expected. A few years later EzeBongiovi and Aguila Kubrick meet each other. After some time they started working together on the novelty combat system that later would be oficially called Novelty Combat System (NCS).
+As soon as Aguila asked for help `Nowey` jumped in! Thinking and documenting all of the races for the system Aguila was building. After some time, Aguila Kubrick gave up on the project. He realized it was much more work than everyone expected. A few years later EzeBongiovi and Aguila Kubrick meet each other. A natural talk between nerds started where they shared dead projects... As soon as EzeBongiovi heard about building the best combat system ever! He jumped in as well! So they started working together on the novelty combat system that later would be oficially called **NCS**.
 
-Since it's early stage, `Nowey Lytton` contributed to the project and even today, the races and classes you are playing were `Nowey`'s idea. That's why we want to give her special thanks. She supported the project since day 1.
+Since it's early stage, `Nowey Lytton` contributed to the project and even today, the races and classes you are playing with are `Nowey`'s idea. That's why we want to give her special thanks for supporting the project since day 1.
 
 Hope you read this someday. Thank you!
