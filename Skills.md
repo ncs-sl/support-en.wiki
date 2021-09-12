@@ -15,6 +15,10 @@ Will affect the targeted user whether the skill is offensive, healing or support
 
 Will affect only the caster
 
+### Direction skill
+
+Will affect the nearest enemy in front of the caster.
+
 ***
 
 ## Offensive
