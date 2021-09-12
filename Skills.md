@@ -1,5 +1,4 @@
 # Skills
-
 Each **race** has a single special skill and strength that makes each of them unique. Even when they have their unique abilities, we work hard on doing a balanced system. That's why any **class** and any **race** would be as strong as any. To seeing each race's special abilities go to [**Races & Classes**](https://github.com/ncs-sl/support/wiki/Races-&-classes).
 
 ## Type of targets:
@@ -15,6 +14,8 @@ Will affect the targeted user whether the skill is offensive, healing or support
 ### Self skill
 
 Will affect only the caster
+
+***
 
 ## Offensive
 
