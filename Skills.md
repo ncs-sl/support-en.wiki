@@ -47,6 +47,8 @@ Will affect the nearest enemy in front of the caster.
 * **Jinx:** Causes damage to an enemy target's health and stamina in exchange of your racial points. The enemy gets cursed as well
 * **GritDraw:** Causes damage to an enemy target's stamina and weakens it.
 
+***
+
 ## Healing
 
 ### DPS
@@ -68,6 +70,8 @@ Will affect the nearest enemy in front of the caster.
 
 * **Revitalize:** Provides stamina to an ally target
 * **GritAlly:** Recovers health and removes stunning effects
+
+***
 
 ## Support
 
