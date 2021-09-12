@@ -13,6 +13,10 @@ That's why we provide a repository for reporting issues or asking for new featur
 
 Developers: [EzeBongiovi](https://github.com/ezebongiovi), Aguila Kubrick
 
+# Where can we find the system active?
+
+You can visit us on our lab and test field. 
+
 # How does the system work?
 
 Go try it yourself!
