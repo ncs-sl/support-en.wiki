@@ -57,11 +57,11 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 **Racial recovery**: Uses `Gravel` skill for gaining racial points.
 
-**Special skill**: `Rock`
+**Special skill**: `Rock` - Becomes temporarily invulnerable
 
 **Strength**: `Moderate self-healing capabilities. High resistance`
 
-**Description**: `To be completed`
+**Description**: They can become temporarily invulnerable. Pay attention to chat logs 👀 
 
 * **DPS**: Scoria
 * **Healer**: Magma
