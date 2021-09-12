@@ -6,7 +6,7 @@
 
 **Special skill**: `Evolution`
 
-**Strength**: `Overall strength with high Self-Healing`
+**Strength**: `Overall strength with high Self-Healing capabilities`
 
 **Description**: Alien is a race that would feel comfortably on any class. It's `racial recovery` skill provides
 the Alien with a notable self-healing effect. Also it's `special skill` allows this race to temporary increase
@@ -42,7 +42,7 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 **Special skill**: `Silence`
 
-**Strength**: `Can prevent enemies to use any skill temporarily. High self-heal recovery`
+**Strength**: `Can prevent enemies to use any skill temporarily. High self-heal capabilities`
 
 **Description**: Fae is a dangerous enemy because of it's strong healing capabilities and the way it can temporarily disable enemies
 
