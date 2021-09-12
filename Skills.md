@@ -81,7 +81,7 @@ Will affect the nearest enemy in front of the caster.
 
 ### Healer
 
-* **Empower:** Temporarily increases the target's melee damage and it's perception stat.
+* **Empower:** Temporarily increases the target's melee damage and it's [perception](https://github.com/ncs-sl/support-en/wiki/Stats) stat.
 * **Flank:** Temporarily increase armor to an ally target
 * **Endurance:** Temporarily increase max stamina in exchange of racial points
 * **TeamHeal:** Heals ally's in the erea with a regeneration effect.
