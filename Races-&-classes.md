@@ -61,9 +61,77 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 **Strength**: `High self-healing capabilities. High resistance`
 
-**Description**: -
+**Description**: `To be completed`
 
 * **DPS**: Scoria
 * **Healer**: Magma
 * **Tank**: Rock
 * **Caster**: Golem
+
+# Mortal
+
+<img width=300 height=500 src="https://i.pinimg.com/564x/a9/ea/3d/a9ea3d1193eaf1175f39609a099ff9c4.jpg"/>
+
+**Racial recovery**: `To be completed`
+
+**Special skill**: `To be completed`
+
+**Strength**: `To be completed`
+
+**Description**: `To be completed`
+
+* **DPS**: `To be completed`
+* **Healer**: `To be completed`
+* **Tank**: `To be completed`
+* **Caster**: `To be completed`
+
+# Vampire
+
+<img width=400 height=500 src="https://i.pinimg.com/564x/33/eb/c5/33ebc59008f9ca680a7c2f97009df793.jpg"/>
+
+**Racial recovery**: `To be completed`
+
+**Special skill**: `To be completed`
+
+**Strength**: `To be completed`
+
+**Description**: `To be completed`
+
+* **DPS**: `To be completed`
+* **Healer**: `To be completed`
+* **Tank**: `To be completed`
+* **Caster**: `To be completed`
+
+# WereWolf
+
+<img width=400 height=500 src="https://i.pinimg.com/564x/5e/90/84/5e9084d24d75cb12d1a047eba2fb6f80.jpg"/>
+
+**Racial recovery**: `To be completed`
+
+**Special skill**: `To be completed`
+
+**Strength**: `To be completed`
+
+**Description**: `To be completed`
+
+* **DPS**: `To be completed`
+* **Healer**: `To be completed`
+* **Tank**: `To be completed`
+* **Caster**: `To be completed`
+
+# Zombie
+
+<img width=400 height=500 src="https://i.pinimg.com/564x/11/64/6d/11646d131730f8da7c0152e69b2697fb.jpg"/>
+
+**Racial recovery**: `To be completed`
+
+**Special skill**: `To be completed`
+
+**Strength**: `To be completed`
+
+**Description**: `To be completed`
+
+* **DPS**: `To be completed`
+* **Healer**: `To be completed`
+* **Tank**: `To be completed`
+* **Caster**: `To be completed`
