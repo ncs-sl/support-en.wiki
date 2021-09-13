@@ -110,7 +110,7 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 **Special skill**: `Reflect` - Reflects damage received from any source.
 
-**Strength**: They benefit from damage taken. Their basic physical attacks will increase as their life drops.
+**Strength**: They benefit from damage taken
 
 **Description**: This is a breed that will allow you to damage them. Because they need it! So be careful, you might think you are winning a fight here, but you might be wrong.
 
