@@ -2,7 +2,7 @@
 
 <img width=400 height=400 src="https://i.pinimg.com/564x/b5/ba/a3/b5baa3c085cd515dd77f94692b095834.jpg"/>
 
-**Racial recovery**: Uses `Abduction` skill for gaining racial points.
+**Racial recovery**: Uses `Abduction` skill for stealing racial points from the enemy. 
 
 **Special skill**: `Evolution`
 
