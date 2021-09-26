@@ -2,7 +2,7 @@
 
 <img width=400 height=400 src="https://i.pinimg.com/564x/b5/ba/a3/b5baa3c085cd515dd77f94692b095834.jpg"/>
 
-**Racial recovery**: Uses `Abduction` skill for stealing racial points from the enemy. 
+**Racial recovery**: Uses `Abduction` skill for gaining racial points. 
 
 **Special skill**: `Evolution`
 
@@ -21,7 +21,7 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 <img width=350 height=500 src="https://i.pinimg.com/564x/91/20/ee/9120ee108876ab1cf2b764474b31cc3b.jpg"/>
 
-**Racial recovery**: Uses `Hook` skill for gaining racial points.
+**Racial recovery**: Uses `Hook` skill for for stealing racial points from the enemy.
 
 **Special skill**: `BioRegen`
 
