@@ -68,8 +68,8 @@ Will affect the nearest enemy in front of the caster.
 
 ### Caster
 
-* **Revitalize:** Provides stamina to an ally target
-* **GritAlly:** Recovers health and removes stunning effects
+* **Revitalize:** Recovers health and removes stunning effects
+* **GritAlly:** Provides stamina to an ally target
 
 ***
 
