@@ -14,8 +14,8 @@ it's stat points. Which makes the `Alien` stronger on any aspect of the characte
 
 * **DPS**: Tyrant
 * **Healer**: XenoMedic
-* **Tank**: Ravager
-* **Caster**: Telepath
+* **Tank**: Telepath
+* **Caster**: Ravager
 
 # Android
 
